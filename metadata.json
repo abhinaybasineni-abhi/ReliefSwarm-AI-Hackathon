@@ -1,0 +1,8 @@
+{
+  "name": "ReliefSwarm AI",
+  "description": "Autonomous emergency response and supply chain logistics command platform coordinating multi-agent AI reasoning, geospatial operations, warehouse inventory, and relief fleet missions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

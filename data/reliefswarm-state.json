@@ -1,0 +1,2277 @@
+{
+  "scenarioLabel": "Nagapattinam District Flood Emergency · Tamil Nadu, India",
+  "incidents": [
+    {
+      "id": "INC-106",
+      "title": "High Flood — Sirkazhi, Nagapattinam District",
+      "locationName": "Sirkazhi, Nagapattinam District",
+      "coordinates": [
+        10.7672,
+        79.8449
+      ],
+      "disasterType": "Flood",
+      "severity": "High",
+      "affectedPopulation": 9600,
+      "requiredResources": {
+        "food": 1900,
+        "water": 4600,
+        "medicine": 320,
+        "blankets": 1400,
+        "kits": 475
+      },
+      "status": "Contained",
+      "reportedAt": "2026-12-10T10:57:28.878Z",
+      "radiusKm": 17,
+      "description": "Simulated high flood emergency impacting 9,600 residents in Sirkazhi, Nagapattinam District.",
+      "isSimulated": true
+    },
+    {
+      "id": "INC-101",
+      "title": "Critical Coastal Flood — Keechankuppam & Akkaraipettai Belt",
+      "locationName": "Keechankuppam, Nagapattinam District",
+      "districtSector": "Nagapattinam Coastal Ward",
+      "coordinates": [
+        10.7525,
+        79.8488
+      ],
+      "disasterType": "Flood",
+      "severity": "Critical",
+      "affectedPopulation": 16400,
+      "requiredResources": {
+        "food": 4200,
+        "water": 9500,
+        "medicine": 650,
+        "blankets": 3100,
+        "kits": 1200
+      },
+      "status": "Dispatched",
+      "reportedAt": "2026-12-09T18:30:00.000Z",
+      "radiusKm": 9,
+      "description": "Uppanar canal breach and 1.6m storm-tide backflow submerged fishing hamlets and cut off eastern coastal lane.",
+      "isSimulated": true
+    },
+    {
+      "id": "INC-102",
+      "title": "Critical Riverine Flood — Velankanni & Prathabaramapuram Sector",
+      "locationName": "Velankanni, Nagapattinam District",
+      "districtSector": "Velankanni Southern Basin",
+      "coordinates": [
+        10.6819,
+        79.8437
+      ],
+      "disasterType": "Flood",
+      "severity": "Critical",
+      "affectedPopulation": 18200,
+      "requiredResources": {
+        "food": 2800,
+        "water": 6400,
+        "medicine": 420,
+        "blankets": 1800,
+        "kits": 800
+      },
+      "status": "Dispatched",
+      "reportedAt": "2026-12-09T19:10:00.000Z",
+      "radiusKm": 10,
+      "description": "Vellaiyar river overflow isolated pilgrim and coastal wards; amphibious hull required for flooded last-mile approach.",
+      "isSimulated": true
+    },
+    {
+      "id": "INC-103",
+      "title": "High Monsoon Inundation — Kilvelur & Nagore Lowland Villages",
+      "locationName": "Kilvelur, Nagapattinam District",
+      "districtSector": "Kilvelur Inland Taluk",
+      "coordinates": [
+        10.7654,
+        79.7445
+      ],
+      "disasterType": "Flood",
+      "severity": "High",
+      "affectedPopulation": 11800,
+      "requiredResources": {
+        "food": 1500,
+        "water": 3200,
+        "medicine": 380,
+        "blankets": 1200,
+        "kits": 540
+      },
+      "status": "Contained",
+      "reportedAt": "2026-12-09T19:45:00.000Z",
+      "radiusKm": 8,
+      "description": "Paddy basin waterlogging washed out SH-66 feeder culverts; relief convoy awaiting vehicle lock via Thiruvarur ridge detour.",
+      "isSimulated": true
+    },
+    {
+      "id": "INC-104",
+      "title": "Medium (Moderate) Backflow — Thirukkuvalai & Vedaranyam Delta",
+      "locationName": "Thirukkuvalai, Nagapattinam District",
+      "districtSector": "Thirukkuvalai – Vedaranyam Marshes",
+      "coordinates": [
+        10.5855,
+        79.7985
+      ],
+      "disasterType": "Flood",
+      "severity": "Moderate",
+      "affectedPopulation": 6200,
+      "requiredResources": {
+        "food": 1100,
+        "water": 2400,
+        "medicine": 180,
+        "blankets": 600,
+        "kits": 300
+      },
+      "status": "Contained",
+      "reportedAt": "2026-12-09T18:30:00.000Z",
+      "radiusKm": 7,
+      "description": "Medium-severity (Moderate) monsoon drainage backflow across rural panchayat lanes; initial clean-water and kit replenishment completed.",
+      "isSimulated": true
+    },
+    {
+      "id": "INC-105",
+      "title": "High Flood Watch — Sirkazhi & Vaitheeswarankoil Sector",
+      "locationName": "Sirkazhi, Nagapattinam District",
+      "districtSector": "Northern Kollidam Belt",
+      "coordinates": [
+        11.2392,
+        79.7362
+      ],
+      "disasterType": "Flood",
+      "severity": "High",
+      "affectedPopulation": 9600,
+      "requiredResources": {
+        "food": 1900,
+        "water": 4600,
+        "medicine": 320,
+        "blankets": 1400,
+        "kits": 620
+      },
+      "status": "Active",
+      "reportedAt": "2026-12-09T19:45:00.000Z",
+      "radiusKm": 8,
+      "description": "Kollidam tributary cresting north embankment; coastal Sirkazhi–Karaikal feeder flooded, requiring inland bypass staging.",
+      "isSimulated": true
+    }
+  ],
+  "warehouses": [
+    {
+      "id": "WH-01",
+      "name": "Thanjavur Cauvery Delta Hub",
+      "locationName": "Thanjavur Logistics Park",
+      "coordinates": [
+        10.787,
+        79.1378
+      ],
+      "supplierName": "Cauvery Basin Civil Supplies Corp.",
+      "supplierContact": "+91-4362-230-810",
+      "availableStock": {
+        "food": 16600,
+        "water": 37400,
+        "medicine": 2280,
+        "blankets": 10600,
+        "kits": 4925
+      },
+      "reservedStock": {
+        "food": 4200,
+        "water": 9500,
+        "medicine": 650,
+        "blankets": 3100,
+        "kits": 1200
+      },
+      "lowStockThresholds": {
+        "food": 3000,
+        "water": 6000,
+        "medicine": 500,
+        "blankets": 2000,
+        "kits": 800
+      },
+      "operationalStatus": "Operational",
+      "isSimulated": true
+    },
+    {
+      "id": "WH-02",
+      "name": "Chennai Central Port Reserve",
+      "locationName": "Chennai North Port",
+      "coordinates": [
+        13.0827,
+        80.2707
+      ],
+      "supplierName": "BayCorridor Relief Supply Co.",
+      "supplierContact": "+91-44-2520-8810",
+      "availableStock": {
+        "food": 11200,
+        "water": 26000,
+        "medicine": 1450,
+        "blankets": 8400,
+        "kits": 3200
+      },
+      "reservedStock": {
+        "food": 2800,
+        "water": 6400,
+        "medicine": 420,
+        "blankets": 1800,
+        "kits": 800
+      },
+      "lowStockThresholds": {
+        "food": 2500,
+        "water": 5000,
+        "medicine": 400,
+        "blankets": 1500,
+        "kits": 700
+      },
+      "operationalStatus": "Operational",
+      "isSimulated": true
+    },
+    {
+      "id": "WH-03",
+      "name": "Villupuram Southern Staging Base",
+      "locationName": "Villupuram Rail Junction",
+      "coordinates": [
+        11.9401,
+        79.4861
+      ],
+      "supplierName": "Coromandel Medical & Relief Trust",
+      "supplierContact": "+91-4146-240-112",
+      "availableStock": {
+        "food": 6400,
+        "water": 13800,
+        "medicine": 520,
+        "blankets": 3900,
+        "kits": 1400
+      },
+      "reservedStock": {
+        "food": 0,
+        "water": 0,
+        "medicine": 0,
+        "blankets": 0,
+        "kits": 0
+      },
+      "lowStockThresholds": {
+        "food": 2000,
+        "water": 4000,
+        "medicine": 600,
+        "blankets": 1200,
+        "kits": 600
+      },
+      "operationalStatus": "Operational",
+      "isSimulated": true
+    },
+    {
+      "id": "WH-04",
+      "name": "Tiruchirappalli Rapid Air & Pharma Cache",
+      "locationName": "Trichy Airport Depot",
+      "coordinates": [
+        10.7654,
+        78.7097
+      ],
+      "supplierName": "Deccan Rapid Pharma Logistics",
+      "supplierContact": "+91-431-234-9044",
+      "availableStock": {
+        "food": 3700,
+        "water": 7800,
+        "medicine": 1720,
+        "blankets": 1700,
+        "kits": 1360
+      },
+      "reservedStock": {
+        "food": 0,
+        "water": 0,
+        "medicine": 0,
+        "blankets": 0,
+        "kits": 0
+      },
+      "lowStockThresholds": {
+        "food": 1800,
+        "water": 3500,
+        "medicine": 450,
+        "blankets": 1000,
+        "kits": 500
+      },
+      "operationalStatus": "Constrained",
+      "isSimulated": true
+    }
+  ],
+  "shelters": [
+    {
+      "id": "HSP-01",
+      "name": "Government District Headquarters Hospital, Nagapattinam",
+      "facilityType": "Hospital",
+      "locationName": "Nagapattinam Town",
+      "coordinates": [
+        10.7662,
+        79.8415
+      ],
+      "capacity": 650,
+      "currentOccupancy": 595,
+      "status": "Near Capacity",
+      "isSimulated": true
+    },
+    {
+      "id": "HSP-02",
+      "name": "Sirkazhi Taluk Emergency Hospital",
+      "facilityType": "Hospital",
+      "locationName": "Sirkazhi",
+      "coordinates": [
+        11.2375,
+        79.7398
+      ],
+      "capacity": 380,
+      "currentOccupancy": 290,
+      "status": "Open",
+      "isSimulated": true
+    },
+    {
+      "id": "HSP-03",
+      "name": "Velankanni Primary Health & Triage Center",
+      "facilityType": "Hospital",
+      "locationName": "Velankanni",
+      "coordinates": [
+        10.6838,
+        79.8401
+      ],
+      "capacity": 260,
+      "currentOccupancy": 248,
+      "status": "Near Capacity",
+      "isSimulated": true
+    },
+    {
+      "id": "SHL-01",
+      "name": "Nagapattinam Polytechnic Relief Camp",
+      "facilityType": "Shelter",
+      "locationName": "Nagapattinam West",
+      "coordinates": [
+        10.7795,
+        79.8322
+      ],
+      "capacity": 3400,
+      "currentOccupancy": 2850,
+      "status": "Near Capacity",
+      "isSimulated": true
+    },
+    {
+      "id": "SHL-02",
+      "name": "Velankanni Highground Community Shelter",
+      "facilityType": "Shelter",
+      "locationName": "Velankanni Highground",
+      "coordinates": [
+        10.6852,
+        79.8495
+      ],
+      "capacity": 2900,
+      "currentOccupancy": 2120,
+      "status": "Open",
+      "isSimulated": true
+    },
+    {
+      "id": "SHL-03",
+      "name": "Kilvelur Government School Evacuation Camp",
+      "facilityType": "Shelter",
+      "locationName": "Kilvelur",
+      "coordinates": [
+        10.7681,
+        79.7478
+      ],
+      "capacity": 1600,
+      "currentOccupancy": 920,
+      "status": "Open",
+      "isSimulated": true
+    }
+  ],
+  "blockedRoads": [
+    {
+      "id": "BLK-01",
+      "name": "ECR Keechankuppam – Velankanni Coastal Causeway",
+      "corridor": "East Coast Road (NH-32)",
+      "coordinates": [
+        [
+          10.755,
+          79.847
+        ],
+        [
+          10.715,
+          79.844
+        ],
+        [
+          10.684,
+          79.843
+        ]
+      ],
+      "reason": "Submerged under 1.6m coastal surge and canal backflow",
+      "severity": "Critical",
+      "estimatedClearanceHours": 20,
+      "isSimulated": true
+    },
+    {
+      "id": "BLK-02",
+      "name": "Nagapattinam – Nagore Kadambadi Bridge Approach",
+      "corridor": "Nagore Coastal Link",
+      "coordinates": [
+        [
+          10.788,
+          79.844
+        ],
+        [
+          10.816,
+          79.842
+        ]
+      ],
+      "reason": "Bridge abutment scour and washed-out asphalt embankment",
+      "severity": "Critical",
+      "estimatedClearanceHours": 16,
+      "isSimulated": true
+    },
+    {
+      "id": "BLK-03",
+      "name": "Kilvelur – Thiruvarur SH-66 Culvert Span",
+      "corridor": "SH-66 Eastbound Feeder",
+      "coordinates": [
+        [
+          10.764,
+          79.746
+        ],
+        [
+          10.767,
+          79.702
+        ]
+      ],
+      "reason": "Overflow deck clearance warning; heavy relief freight detoured",
+      "severity": "High",
+      "estimatedClearanceHours": 9,
+      "isSimulated": true
+    },
+    {
+      "id": "BLK-04",
+      "name": "Sirkazhi – Karaikal Coastal Feeder",
+      "corridor": "NH-32 North Delta",
+      "coordinates": [
+        [
+          11.215,
+          79.761
+        ],
+        [
+          11.095,
+          79.811
+        ]
+      ],
+      "reason": "Kollidam drainage cresting over low-lying causeway",
+      "severity": "High",
+      "estimatedClearanceHours": 12,
+      "isSimulated": true
+    }
+  ],
+  "fleet": [
+    {
+      "id": "FLT-01",
+      "callsign": "AQUA-HAWK 01",
+      "type": "Amphibious Carrier",
+      "capacityTons": 14,
+      "maxUnits": 12500,
+      "currentLocationName": "En route to Velankanni Southern Basin (64%)",
+      "coordinates": [
+        11.24,
+        79.52
+      ],
+      "status": "In Transit",
+      "assignedMissionId": "MSN-402",
+      "fuelPercent": 78,
+      "speedKmh": 46,
+      "isSimulated": true
+    },
+    {
+      "id": "FLT-02",
+      "callsign": "TITAN-CARGO 04",
+      "type": "Heavy Relief Truck",
+      "capacityTons": 22,
+      "maxUnits": 20000,
+      "currentLocationName": "En route to Keechankuppam Coastal Ward (52%)",
+      "coordinates": [
+        10.775,
+        79.485
+      ],
+      "status": "In Transit",
+      "assignedMissionId": "MSN-401",
+      "fuelPercent": 84,
+      "speedKmh": 58,
+      "isSimulated": true
+    },
+    {
+      "id": "FLT-03",
+      "callsign": "AERO-LIFTER 02",
+      "type": "Cargo Helicopter",
+      "capacityTons": 6,
+      "maxUnits": 6000,
+      "currentLocationName": "Kilvelur, Nagapattinam District",
+      "coordinates": [
+        10.7654,
+        79.7445
+      ],
+      "status": "Available",
+      "assignedMissionId": null,
+      "fuelPercent": 95,
+      "speedKmh": 195,
+      "isSimulated": true
+    },
+    {
+      "id": "FLT-04",
+      "callsign": "MED-PULSE 07",
+      "type": "Medical Cold-Chain Van",
+      "capacityTons": 5,
+      "maxUnits": 5500,
+      "currentLocationName": "Thanjavur Logistics Park",
+      "coordinates": [
+        10.791,
+        79.146
+      ],
+      "status": "Available",
+      "assignedMissionId": null,
+      "fuelPercent": 91,
+      "speedKmh": 68,
+      "isSimulated": true
+    },
+    {
+      "id": "FLT-05",
+      "callsign": "RIDGE-RUNNER 03",
+      "type": "All-Terrain Convoy",
+      "capacityTons": 12,
+      "maxUnits": 11000,
+      "currentLocationName": "Villupuram Rail Junction",
+      "coordinates": [
+        11.945,
+        79.492
+      ],
+      "status": "Available",
+      "assignedMissionId": null,
+      "fuelPercent": 88,
+      "speedKmh": 54,
+      "isSimulated": true
+    },
+    {
+      "id": "FLT-06",
+      "callsign": "IRON-ATLAS 09",
+      "type": "Heavy Relief Truck",
+      "capacityTons": 24,
+      "maxUnits": 22000,
+      "currentLocationName": "Sirkazhi, Nagapattinam District",
+      "coordinates": [
+        10.7672,
+        79.8449
+      ],
+      "status": "Available",
+      "assignedMissionId": null,
+      "fuelPercent": 86,
+      "speedKmh": 56,
+      "isSimulated": true
+    },
+    {
+      "id": "FLT-07",
+      "callsign": "AMPHIB-DELTA 05",
+      "type": "Amphibious Carrier",
+      "capacityTons": 15,
+      "maxUnits": 13000,
+      "currentLocationName": "Thiruvarur Forward Staging Yard",
+      "coordinates": [
+        10.772,
+        79.636
+      ],
+      "status": "Available",
+      "assignedMissionId": null,
+      "fuelPercent": 81,
+      "speedKmh": 45,
+      "isSimulated": true
+    }
+  ],
+  "missions": [
+    {
+      "id": "MSN-405",
+      "incidentId": "INC-106",
+      "incidentTitle": "High Flood — Sirkazhi, Nagapattinam District",
+      "locationName": "Sirkazhi, Nagapattinam District",
+      "priority": "P2 - High",
+      "warehouseId": "WH-01",
+      "warehouseName": "Thanjavur Cauvery Delta Hub",
+      "allocatedResources": {
+        "food": 1900,
+        "water": 4600,
+        "medicine": 320,
+        "blankets": 1400,
+        "kits": 475
+      },
+      "vehicleId": "FLT-06",
+      "vehicleCallsign": "IRON-ATLAS 09",
+      "routeId": "RT-WEST-0008",
+      "routeName": "Inland Ridge Detour Corridor",
+      "routeWaypoints": [
+        [
+          10.787,
+          79.1378
+        ],
+        [
+          10.9371,
+          79.2514
+        ],
+        [
+          10.8872,
+          79.6649
+        ],
+        [
+          10.7672,
+          79.8449
+        ]
+      ],
+      "distanceKm": 90.1,
+      "estimatedMinutes": 108,
+      "safetyScore": 92,
+      "status": "Delivered",
+      "progressPercent": 100,
+      "createdAt": "2026-12-10T10:57:31.136Z",
+      "timeline": [
+        {
+          "id": "tl-1-MSN-405",
+          "timestamp": "2026-12-10T10:57:31.136Z",
+          "status": "Pending",
+          "label": "Structured report generated for Sirkazhi, Nagapattinam District",
+          "actor": "Disaster Monitoring Agent"
+        },
+        {
+          "id": "tl-2-MSN-405",
+          "timestamp": "2026-12-10T10:57:31.136Z",
+          "status": "Approved",
+          "label": "Reserved 8,695 units at Thanjavur Cauvery Delta Hub",
+          "actor": "Supply Intelligence Agent"
+        },
+        {
+          "id": "tl-3-MSN-405",
+          "timestamp": "2026-12-10T10:57:33.671Z",
+          "status": "Assigned",
+          "label": "Central Orchestrator dispatched IRON-ATLAS 09 on Inland Ridge Detour Corridor",
+          "actor": "Central AI Orchestrator"
+        },
+        {
+          "id": "evt-1796900254096-a03h",
+          "timestamp": "2026-12-10T10:57:34.096Z",
+          "status": "In Transit",
+          "label": "Mission status updated to In Transit",
+          "actor": "Mission Control"
+        },
+        {
+          "id": "evt-1796900254661-ocnl",
+          "timestamp": "2026-12-10T10:57:34.661Z",
+          "status": "Delivered",
+          "label": "Mission status updated to Delivered",
+          "actor": "Mission Control"
+        }
+      ],
+      "decision": {
+        "missionId": "MSN-405",
+        "incidentId": "INC-106",
+        "reasoningSource": "rule-based-fallback",
+        "priorityScore": 83,
+        "priorityReason": "Severity High Flood impacting 9,600 residents yields P2 - High (83/100).",
+        "warehouseReason": "Selected Thanjavur Cauvery Delta Hub (77.3 km, 100% coverage, score 92/100).",
+        "allocationReason": "Reserved 1900 food, 4600L water, 320 medicine, 1400 blankets, 475 kits without over-allocation.",
+        "routeReason": "Cleared Inland Ridge Detour Corridor (90.1 km, ~108 min, safety 92/100, risk 8/100).",
+        "fleetReason": "Dispatched IRON-ATLAS 09 (Heavy Relief Truck, suitability 94/100) with zero schedule conflicts.",
+        "overallConfidence": 90,
+        "factors": [
+          {
+            "dimension": "Priority",
+            "selectedOption": "P2 - High",
+            "score": 83,
+            "rationale": "Severity High Flood impacting 9,600 residents yields P2 - High (83/100).",
+            "alternativesConsidered": "Lower urgency tiers excluded by severity & population exposure"
+          },
+          {
+            "dimension": "Warehouse",
+            "selectedOption": "Thanjavur Cauvery Delta Hub",
+            "score": 92,
+            "rationale": "Selected Thanjavur Cauvery Delta Hub (77.3 km, 100% coverage, score 92/100).",
+            "alternativesConsidered": "Villupuram Southern Staging Base (136.2 km, 100% coverage, score 85)"
+          },
+          {
+            "dimension": "Supplies",
+            "selectedOption": "8,695 units reserved (100% coverage)",
+            "score": 100,
+            "rationale": "Reserved 1900 food, 4600L water, 320 medicine, 1400 blankets, 475 kits without over-allocation.",
+            "alternativesConsidered": "100% requested quantities fulfilled within unreserved bounds"
+          },
+          {
+            "dimension": "Route",
+            "selectedOption": "Inland Ridge Detour Corridor",
+            "score": 92,
+            "rationale": "Cleared Inland Ridge Detour Corridor (90.1 km, ~108 min, safety 92/100, risk 8/100).",
+            "alternativesConsidered": "NH-83 Southern Basin Bypass Route (89.8 km, safety 90/100, risk 10/100: Clear of active roadblocks)"
+          },
+          {
+            "dimension": "Fleet",
+            "selectedOption": "IRON-ATLAS 09 (Heavy Relief Truck)",
+            "score": 94,
+            "rationale": "Dispatched IRON-ATLAS 09 (Heavy Relief Truck, suitability 94/100) with zero schedule conflicts.",
+            "alternativesConsidered": "AMPHIB-DELTA 05 (Amphibious Carrier, score 93)"
+          }
+        ],
+        "generatedAt": "2026-12-10T10:57:33.671Z"
+      },
+      "isSimulated": true
+    },
+    {
+      "id": "MSN-401",
+      "incidentId": "INC-101",
+      "incidentTitle": "Critical Coastal Flood — Keechankuppam & Akkaraipettai Belt",
+      "locationName": "Keechankuppam, Nagapattinam District",
+      "priority": "P1 - Critical",
+      "warehouseId": "WH-01",
+      "warehouseName": "Thanjavur Cauvery Delta Hub",
+      "allocatedResources": {
+        "food": 4200,
+        "water": 9500,
+        "medicine": 650,
+        "blankets": 3100,
+        "kits": 1200
+      },
+      "vehicleId": "FLT-02",
+      "vehicleCallsign": "TITAN-CARGO 04",
+      "routeId": "RT-INLAND-401",
+      "routeName": "NH-83 Thanjavur – Mannargudi – Nagapattinam Ridge Detour",
+      "routeWaypoints": [
+        [
+          10.787,
+          79.1378
+        ],
+        [
+          10.665,
+          79.45
+        ],
+        [
+          10.695,
+          79.685
+        ],
+        [
+          10.7525,
+          79.8488
+        ]
+      ],
+      "distanceKm": 92.4,
+      "estimatedMinutes": 112,
+      "safetyScore": 92,
+      "status": "In Transit",
+      "progressPercent": 52,
+      "createdAt": "2026-12-09T18:30:00.000Z",
+      "timeline": [
+        {
+          "id": "tl-401-1",
+          "timestamp": "2026-12-09T18:30:00.000Z",
+          "status": "Pending",
+          "label": "Coastal breach alert ingested for Keechankuppam Ward",
+          "actor": "Disaster Monitoring Agent"
+        },
+        {
+          "id": "tl-401-2",
+          "timestamp": "2026-12-09T18:30:00.000Z",
+          "status": "Approved",
+          "label": "18,650 relief units reserved at Thanjavur Cauvery Delta Hub",
+          "actor": "Supply Intelligence Agent"
+        },
+        {
+          "id": "tl-401-3",
+          "timestamp": "2026-12-09T19:10:00.000Z",
+          "status": "Assigned",
+          "label": "TITAN-CARGO 04 assigned on NH-83 Mannargudi Ridge Detour",
+          "actor": "Fleet Coordination Agent"
+        },
+        {
+          "id": "tl-401-4",
+          "timestamp": "2026-12-09T19:45:00.000Z",
+          "status": "In Transit",
+          "label": "Convoy cleared Mannargudi highland; bypassing flooded BLK-01 & BLK-03",
+          "actor": "TITAN-CARGO 04"
+        }
+      ],
+      "decision": {
+        "missionId": "MSN-401",
+        "incidentId": "INC-101",
+        "reasoningSource": "rule-based-fallback",
+        "priorityScore": 96,
+        "priorityReason": "Critical flood impacting 16,400 Keechankuppam residents with urgent medical and drinking water demand yields 96/100 priority (P1 - Critical).",
+        "warehouseReason": "Thanjavur Cauvery Delta Hub holds 100% of required bulk food, water, and medical kits just 78 km west of the flood perimeter.",
+        "allocationReason": "Reserved exact demand (4,200 food, 9,500L water, 650 medicine, 3,100 blankets, 1,200 kits) while preserving reserve thresholds.",
+        "routeReason": "Selected NH-83 Mannargudi Ridge Detour (safety 92/100) to avoid submerged ECR causeway (BLK-01) and SH-66 culvert warning (BLK-03).",
+        "fleetReason": "Assigned TITAN-CARGO 04 (22t Heavy Relief Truck) to haul the consolidated 18,650-unit shipment in one run.",
+        "overallConfidence": 93,
+        "factors": [
+          {
+            "dimension": "Priority",
+            "selectedOption": "P1 - Critical",
+            "score": 96,
+            "rationale": "Severe coastal inundation across Keechankuppam and Akkaraipettai fishing wards.",
+            "alternativesConsidered": "P2 rejected due to urgent hospital triage demand at HSP-01."
+          },
+          {
+            "dimension": "Warehouse",
+            "selectedOption": "Thanjavur Cauvery Delta Hub",
+            "score": 95,
+            "rationale": "Closest inland primary hub outside flood crest with 100% stock coverage.",
+            "alternativesConsidered": "Villupuram Staging Base lacked sufficient medicine buffer."
+          },
+          {
+            "dimension": "Supplies",
+            "selectedOption": "18,650 units reserved (100% coverage)",
+            "score": 100,
+            "rationale": "Zero stockout impact on Thanjavur safety thresholds.",
+            "alternativesConsidered": "Multi-depot split unnecessary."
+          },
+          {
+            "dimension": "Route",
+            "selectedOption": "NH-83 Mannargudi Ridge Detour",
+            "score": 92,
+            "rationale": "Completely bypasses submerged ECR causeway (BLK-01) and SH-66 culvert (BLK-03).",
+            "alternativesConsidered": "Direct SH-66 corridor rejected due to flooded bridge warning."
+          },
+          {
+            "dimension": "Fleet",
+            "selectedOption": "TITAN-CARGO 04 (Heavy Relief Truck)",
+            "score": 92,
+            "rationale": "22-ton payload handles entire consolidated shipment cleanly.",
+            "alternativesConsidered": "Cargo helicopter capacity too small for 9,500L water."
+          }
+        ],
+        "generatedAt": "2026-12-09T18:30:00.000Z"
+      },
+      "isSimulated": true
+    },
+    {
+      "id": "MSN-402",
+      "incidentId": "INC-102",
+      "incidentTitle": "Critical Riverine Flood — Velankanni & Prathabaramapuram Sector",
+      "locationName": "Velankanni, Nagapattinam District",
+      "priority": "P1 - Critical",
+      "warehouseId": "WH-02",
+      "warehouseName": "Chennai Central Port Reserve",
+      "allocatedResources": {
+        "food": 2800,
+        "water": 6400,
+        "medicine": 420,
+        "blankets": 1800,
+        "kits": 800
+      },
+      "vehicleId": "FLT-01",
+      "vehicleCallsign": "AQUA-HAWK 01",
+      "routeId": "RT-DELTA-402",
+      "routeName": "Kumbakonam – Thiruthuraipoondi Amphibious Approach",
+      "routeWaypoints": [
+        [
+          13.0827,
+          80.2707
+        ],
+        [
+          11.9401,
+          79.4861
+        ],
+        [
+          10.96,
+          79.38
+        ],
+        [
+          10.6819,
+          79.8437
+        ]
+      ],
+      "distanceKm": 284.5,
+      "estimatedMinutes": 310,
+      "safetyScore": 89,
+      "status": "In Transit",
+      "progressPercent": 64,
+      "createdAt": "2026-12-09T19:10:00.000Z",
+      "timeline": [
+        {
+          "id": "tl-402-1",
+          "timestamp": "2026-12-09T19:10:00.000Z",
+          "status": "Pending",
+          "label": "Vellaiyar river overflow isolation detected in Velankanni Basin",
+          "actor": "Disaster Monitoring Agent"
+        },
+        {
+          "id": "tl-402-2",
+          "timestamp": "2026-12-09T19:10:00.000Z",
+          "status": "Approved",
+          "label": "12,220 units allocated from Chennai Central Port Reserve",
+          "actor": "Supply Intelligence Agent"
+        },
+        {
+          "id": "tl-402-3",
+          "timestamp": "2026-12-09T19:45:00.000Z",
+          "status": "In Transit",
+          "label": "AQUA-HAWK 01 advancing south via inland Kumbakonam bypass",
+          "actor": "AQUA-HAWK 01"
+        }
+      ],
+      "decision": {
+        "missionId": "MSN-402",
+        "incidentId": "INC-102",
+        "reasoningSource": "rule-based-fallback",
+        "priorityScore": 94,
+        "priorityReason": "Critical flood affecting 18,200 Velankanni residents and triage center HSP-03 scored 94/100 (P1 - Critical).",
+        "warehouseReason": "Chennai Central Port Reserve selected to balance regional throughput while Thanjavur dispatches MSN-401.",
+        "allocationReason": "Allocated 2,800 food, 6,400L water, 420 medicine, 1,800 blankets, and 800 emergency kits.",
+        "routeReason": "Inland Kumbakonam–Thiruthuraipoondi corridor bypasses flooded ECR coastal segments BLK-01 and BLK-04.",
+        "fleetReason": "AQUA-HAWK 01 (Amphibious Carrier) prioritized due to 1.6m inundated last-mile approaches in Velankanni.",
+        "overallConfidence": 91,
+        "factors": [
+          {
+            "dimension": "Priority",
+            "selectedOption": "P1 - Critical",
+            "score": 94,
+            "rationale": "18,200 residents isolated by Vellaiyar overflow.",
+            "alternativesConsidered": "Lower tiers unsuitable given HSP-03 near-capacity load."
+          },
+          {
+            "dimension": "Warehouse",
+            "selectedOption": "Chennai Central Port Reserve",
+            "score": 89,
+            "rationale": "High unreserved inventory avoids exhausting Thanjavur reserves.",
+            "alternativesConsidered": "Thanjavur Hub concurrently loaded for MSN-401."
+          },
+          {
+            "dimension": "Supplies",
+            "selectedOption": "12,220 units reserved (100% coverage)",
+            "score": 100,
+            "rationale": "Complete kit coverage without breaching thresholds.",
+            "alternativesConsidered": "None required."
+          },
+          {
+            "dimension": "Route",
+            "selectedOption": "Inland Kumbakonam–Thiruthuraipoondi Corridor",
+            "score": 89,
+            "rationale": "Avoids coastal surge blocks BLK-01 and BLK-04.",
+            "alternativesConsidered": "ECR coastal highway submerged."
+          },
+          {
+            "dimension": "Fleet",
+            "selectedOption": "AQUA-HAWK 01 (Amphibious Carrier)",
+            "score": 94,
+            "rationale": "Amphibious hull handles flooded final approach to SHL-02.",
+            "alternativesConsidered": "Standard truck unable to ford Vellaiyar spillways."
+          }
+        ],
+        "generatedAt": "2026-12-09T19:10:00.000Z"
+      },
+      "isSimulated": true
+    },
+    {
+      "id": "MSN-403",
+      "incidentId": "INC-103",
+      "incidentTitle": "High Monsoon Inundation — Kilvelur & Nagore Lowland Villages",
+      "locationName": "Kilvelur, Nagapattinam District",
+      "priority": "P2 - High",
+      "warehouseId": "WH-04",
+      "warehouseName": "Tiruchirappalli Rapid Air & Pharma Cache",
+      "allocatedResources": {
+        "food": 1500,
+        "water": 3200,
+        "medicine": 380,
+        "blankets": 1200,
+        "kits": 540
+      },
+      "vehicleId": "FLT-03",
+      "vehicleCallsign": "AERO-LIFTER 02",
+      "routeId": "RT-AIR-403",
+      "routeName": "Trichy – Needamangalam Highground Bypass",
+      "routeWaypoints": [
+        [
+          10.7654,
+          78.7097
+        ],
+        [
+          10.72,
+          79.35
+        ],
+        [
+          10.7654,
+          79.7445
+        ]
+      ],
+      "distanceKm": 118.6,
+      "estimatedMinutes": 92,
+      "safetyScore": 88,
+      "status": "Delivered",
+      "progressPercent": 100,
+      "createdAt": "2026-12-09T19:45:00.000Z",
+      "timeline": [
+        {
+          "id": "tl-403-1",
+          "timestamp": "2026-12-09T19:45:00.000Z",
+          "status": "Pending",
+          "label": "Paddy basin flood blocked Kilvelur SH-66 culvert",
+          "actor": "Disaster Monitoring Agent"
+        },
+        {
+          "id": "tl-403-2",
+          "timestamp": "2026-12-09T20:15:00.000Z",
+          "status": "Approved",
+          "label": "Approved 6,820-unit allocation from Trichy Cache; awaiting vehicle dispatch",
+          "actor": "Central AI Orchestrator"
+        },
+        {
+          "id": "evt-1796900255454-i7wu",
+          "timestamp": "2026-12-10T10:57:35.454Z",
+          "status": "Assigned",
+          "label": "Vehicle AERO-LIFTER 02 (Cargo Helicopter) assigned",
+          "actor": "Fleet Operations"
+        },
+        {
+          "id": "evt-1796900297601-axc5",
+          "timestamp": "2026-12-10T10:58:17.601Z",
+          "status": "In Transit",
+          "label": "Mission status updated to In Transit",
+          "actor": "Mission Control"
+        },
+        {
+          "id": "evt-1796900298994-xi0r",
+          "timestamp": "2026-12-10T10:58:18.994Z",
+          "status": "Delivered",
+          "label": "Mission status updated to Delivered",
+          "actor": "Mission Control"
+        }
+      ],
+      "decision": {
+        "missionId": "MSN-403",
+        "incidentId": "INC-103",
+        "reasoningSource": "rule-based-fallback",
+        "priorityScore": 82,
+        "priorityReason": "High-severity flooding blocking SH-66 approach scored 82/100 (P2 - High) for Kilvelur evacuation camp SHL-03.",
+        "warehouseReason": "Trichy Rapid Air & Pharma Cache lies west of flooded delta zones with abundant medical stock.",
+        "allocationReason": "Prepared 6,820 total relief units including 380 emergency trauma/waterborne medicine kits.",
+        "routeReason": "Needamangalam Highground Bypass routes south of flooded SH-66 Culvert Span (BLK-03).",
+        "fleetReason": "Pending dispatcher confirmation for AERO-LIFTER 02 or AMPHIB-DELTA 05.",
+        "overallConfidence": 87,
+        "factors": [
+          {
+            "dimension": "Priority",
+            "selectedOption": "P2 - High",
+            "score": 82,
+            "rationale": "11,800 residents cut off behind flooded agricultural basin.",
+            "alternativesConsidered": "P1 reserved for Critical coastal storm surge wards."
+          },
+          {
+            "dimension": "Warehouse",
+            "selectedOption": "Trichy Rapid Air & Pharma Cache",
+            "score": 86,
+            "rationale": "Dry western staging with airlift helipad access.",
+            "alternativesConsidered": "Villupuram Staging Base further north."
+          },
+          {
+            "dimension": "Supplies",
+            "selectedOption": "6,820 units staged",
+            "score": 96,
+            "rationale": "Full demand covered.",
+            "alternativesConsidered": "None."
+          },
+          {
+            "dimension": "Route",
+            "selectedOption": "Needamangalam Highground Bypass",
+            "score": 88,
+            "rationale": "Avoids BLK-03 culvert restriction.",
+            "alternativesConsidered": "SH-66 direct span flooded."
+          },
+          {
+            "dimension": "Fleet",
+            "selectedOption": "Awaiting Dispatch Assignment",
+            "score": 75,
+            "rationale": "Ready for Cargo Helicopter or Amphibious Carrier assignment.",
+            "alternativesConsidered": "Standard van restricted by deep rural waterlogging."
+          }
+        ],
+        "generatedAt": "2026-12-09T19:45:00.000Z"
+      },
+      "isSimulated": true
+    },
+    {
+      "id": "MSN-404",
+      "incidentId": "INC-104",
+      "incidentTitle": "Medium (Moderate) Backflow — Thirukkuvalai & Vedaranyam Delta",
+      "locationName": "Thirukkuvalai, Nagapattinam District",
+      "priority": "P3 - Moderate",
+      "warehouseId": "WH-02",
+      "warehouseName": "Chennai Central Port Reserve",
+      "allocatedResources": {
+        "food": 1100,
+        "water": 2400,
+        "medicine": 180,
+        "blankets": 600,
+        "kits": 300
+      },
+      "vehicleId": null,
+      "vehicleCallsign": "RIDGE-RUNNER 03",
+      "routeId": "RT-DELTA-404",
+      "routeName": "Thiruthuraipoondi Dry Embankment Corridor",
+      "routeWaypoints": [
+        [
+          10.787,
+          79.1378
+        ],
+        [
+          10.55,
+          79.58
+        ],
+        [
+          10.5855,
+          79.7985
+        ]
+      ],
+      "distanceKm": 74.5,
+      "estimatedMinutes": 82,
+      "safetyScore": 95,
+      "status": "Delivered",
+      "progressPercent": 100,
+      "createdAt": "2026-12-09T18:30:00.000Z",
+      "timeline": [
+        {
+          "id": "tl-404-1",
+          "timestamp": "2026-12-09T18:30:00.000Z",
+          "status": "Pending",
+          "label": "Medium backflow flood flagged in Thirukkuvalai panchayat",
+          "actor": "Disaster Monitoring Agent"
+        },
+        {
+          "id": "tl-404-2",
+          "timestamp": "2026-12-09T18:30:00.000Z",
+          "status": "Assigned",
+          "label": "RIDGE-RUNNER 03 dispatched along dry southern embankment",
+          "actor": "Fleet Coordination Agent"
+        },
+        {
+          "id": "tl-404-3",
+          "timestamp": "2026-12-09T19:10:00.000Z",
+          "status": "Delivered",
+          "label": "4,580 replenishment units verified at Thirukkuvalai relief center",
+          "actor": "RIDGE-RUNNER 03"
+        }
+      ],
+      "decision": {
+        "missionId": "MSN-404",
+        "incidentId": "INC-104",
+        "reasoningSource": "rule-based-fallback",
+        "priorityScore": 56,
+        "priorityReason": "Moderate (Medium) monsoon backflow affecting 6,200 residents scored 56/100 (P3 - Moderate).",
+        "warehouseReason": "Fulfilled early via pre-staged southern delta dispatch prior to coastal crest.",
+        "allocationReason": "Dispatched 4,580 units for rural drinking water and shelter replenishment.",
+        "routeReason": "Thiruthuraipoondi Dry Embankment scored 95/100 safety with zero flood blockages.",
+        "fleetReason": "RIDGE-RUNNER 03 completed delivery and re-staged to Villupuram junction.",
+        "overallConfidence": 95,
+        "factors": [
+          {
+            "dimension": "Priority",
+            "selectedOption": "P3 - Moderate",
+            "score": 56,
+            "rationale": "Medium-level drainage backflow; drinking water and kit top-up.",
+            "alternativesConsidered": "Higher tiers reserved for Critical flood zones."
+          },
+          {
+            "dimension": "Warehouse",
+            "selectedOption": "Chennai Central Port Reserve",
+            "score": 93,
+            "rationale": "Clean pre-monsoon transfer completed.",
+            "alternativesConsidered": "None needed."
+          },
+          {
+            "dimension": "Supplies",
+            "selectedOption": "4,580 units delivered",
+            "score": 100,
+            "rationale": "100% fulfilled.",
+            "alternativesConsidered": "None."
+          },
+          {
+            "dimension": "Route",
+            "selectedOption": "Thiruthuraipoondi Dry Embankment",
+            "score": 95,
+            "rationale": "High embankment unobstructed.",
+            "alternativesConsidered": "None needed."
+          },
+          {
+            "dimension": "Fleet",
+            "selectedOption": "RIDGE-RUNNER 03",
+            "score": 91,
+            "rationale": "Rapid turnaround completed.",
+            "alternativesConsidered": "None."
+          }
+        ],
+        "generatedAt": "2026-12-09T18:30:00.000Z"
+      },
+      "isSimulated": true
+    }
+  ],
+  "agents": [
+    {
+      "id": "disaster-monitor",
+      "name": "Disaster Monitoring Agent",
+      "shortName": "Disaster Agent",
+      "role": "Analyses disaster type, severity, affected locations, and urgent requirements.",
+      "status": "Completed",
+      "lastRunAt": "2026-12-10T10:57:33.672Z",
+      "currentTask": "Severity High Flood impacting 9,600 residents with 8,695 requested units yields priority score 83/100 (P2 - High).",
+      "decisionsCount": 15,
+      "executionTimeMs": 142,
+      "lastInputSummary": "{\"disasterType\":\"Flood\",\"locationName\":\"Sirkazhi, Nagapattinam District\",\"severity\":\"High\",\"affe",
+      "lastDecisionSummary": "Severity High Flood impacting 9,600 residents with 8,695 requested units yields priority score 83/100 (P2 - High)."
+    },
+    {
+      "id": "supply-intel",
+      "name": "Supply Intelligence Agent",
+      "shortName": "Supply Agent",
+      "role": "Inspects warehouse food, water, medicine & kits; detects shortages and prevents over-allocation.",
+      "status": "Completed",
+      "lastRunAt": "2026-12-10T10:57:33.672Z",
+      "currentTask": "Selected Thanjavur Cauvery Delta Hub (77.3 km away, 100% coverage, score 92/100). 100% of requested food, water, medicine, blankets & kits available in unreserved stock.",
+      "decisionsCount": 17,
+      "executionTimeMs": 142,
+      "lastInputSummary": "{\"incidentId\":\"INC-106\",\"targetCoordinates\":[10.7672,79.8449],\"urgentRequirements\":{\"food\":1900,",
+      "lastDecisionSummary": "Selected Thanjavur Cauvery Delta Hub (77.3 km away, 100% coverage, score 92/100). 100% of requested food, water, medicine, blankets & kits available in unreserved stock."
+    },
+    {
+      "id": "route-optimizer",
+      "name": "Route Optimization Agent",
+      "shortName": "Route Agent",
+      "role": "Evaluates roadblocks & flood zones, scores corridor risk, and picks safest route.",
+      "status": "Completed",
+      "lastRunAt": "2026-12-10T10:57:33.672Z",
+      "currentTask": "Evaluated 3 corridors; selected Inland Ridge Detour Corridor (90.1 km, ~108 min, safety 92/100, risk 8/100). Clear of active roadblocks.",
+      "decisionsCount": 16,
+      "executionTimeMs": 142,
+      "lastInputSummary": "{\"originWarehouseId\":\"WH-01\",\"originCoords\":[10.787,79.1378],\"destinationCoords\":[10.7672,79.844",
+      "lastDecisionSummary": "Evaluated 3 corridors; selected Inland Ridge Detour Corridor (90.1 km, ~108 min, safety 92/100, risk 8/100). Clear of active roadblocks."
+    },
+    {
+      "id": "fleet-coord",
+      "name": "Fleet Coordination Agent",
+      "shortName": "Fleet Agent",
+      "role": "Inspects vehicle capacity & availability, blocks conflicts, and tracks transit progress.",
+      "status": "Completed",
+      "lastRunAt": "2026-12-10T10:57:33.672Z",
+      "currentTask": "Assigned IRON-ATLAS 09 (Heavy Relief Truck, 24t capacity, 86% fuel, 0.9 km from Thanjavur Cauvery Delta Hub, suitability 94/100) without schedule conflict.",
+      "decisionsCount": 14,
+      "executionTimeMs": 141,
+      "lastInputSummary": "{\"warehouseId\":\"WH-01\",\"payloadUnits\":8695,\"routeName\":\"Inland Ridge Detour Corridor\",\"totalFlee",
+      "lastDecisionSummary": "Assigned IRON-ATLAS 09 (Heavy Relief Truck, 24t capacity, 86% fuel, 0.9 km from Thanjavur Cauvery Delta Hub, suitability 94/100) without schedule conflict."
+    },
+    {
+      "id": "mission-planner",
+      "name": "Mission Planning Agent",
+      "shortName": "Mission Planner",
+      "role": "Combines specialist outputs, prioritises requests, builds relief missions, and tracks completion.",
+      "status": "Completed",
+      "lastRunAt": "2026-12-10T10:57:33.672Z",
+      "currentTask": "Combined 4 specialist assessments into P2 - High relief mission MSN-405 (Approved, readiness 90/100).",
+      "decisionsCount": 13,
+      "executionTimeMs": 132,
+      "lastInputSummary": "{\"incidentId\":\"INC-106\",\"priorityTier\":\"P2 - High\",\"warehouseId\":\"WH-01\",\"routeSafetyScore\":92,\"",
+      "lastDecisionSummary": "Combined 4 specialist assessments into P2 - High relief mission MSN-405 (Approved, readiness 90/100)."
+    },
+    {
+      "id": "central-orchestrator",
+      "name": "Central AI Orchestrator",
+      "shortName": "Orchestrator",
+      "role": "Coordinates all 5 specialised agents via shared emergency context and commits final action plans.",
+      "status": "Completed",
+      "lastRunAt": "2026-12-10T10:57:33.672Z",
+      "currentTask": "Published MSN-405 (P2 - High)",
+      "decisionsCount": 13,
+      "executionTimeMs": 1980,
+      "lastInputSummary": "{\"traceId\":\"TRC-MSN-405\",\"specialistAgentsCompleted\":5,\"sharedContextSections\":5,\"geminiRequeste",
+      "lastDecisionSummary": "Central Orchestrator committed MSN-405 (P2 - High) via Rule-Based Fallback Engine: 8,695 units from Thanjavur Cauvery Delta Hub, safe corridor Inland Ridge Detour Corridor (92/100 safety), assigned IRON-ATLAS 09."
+    }
+  ],
+  "agentMessages": [
+    {
+      "id": "msg-1796900253671-6",
+      "timestamp": "2026-12-10T10:57:33.671Z",
+      "fromAgent": "central-orchestrator",
+      "toAgent": "fleet-coord",
+      "incidentId": "INC-106",
+      "missionId": "MSN-405",
+      "summary": "Published autonomous mission MSN-405 via Rule-Based Fallback",
+      "structuredPayload": {
+        "missionId": "MSN-405",
+        "status": "Assigned",
+        "confidence": 90
+      },
+      "channel": "orchestration"
+    },
+    {
+      "id": "msg-1796900253671-5",
+      "timestamp": "2026-12-10T10:57:33.671Z",
+      "fromAgent": "mission-planner",
+      "toAgent": "central-orchestrator",
+      "incidentId": "INC-106",
+      "missionId": "MSN-405",
+      "summary": "Coordinated blueprint MSN-405 (P2 - High) -> Central Orchestrator",
+      "structuredPayload": {
+        "missionId": "MSN-405",
+        "status": "Assigned",
+        "readinessScore": 90
+      },
+      "channel": "planning"
+    },
+    {
+      "id": "msg-1796900253671-4",
+      "timestamp": "2026-12-10T10:57:33.671Z",
+      "fromAgent": "fleet-coord",
+      "toAgent": "mission-planner",
+      "incidentId": "INC-106",
+      "missionId": "MSN-405",
+      "summary": "Assigned IRON-ATLAS 09 -> Mission Planning Agent (conflict-free)",
+      "structuredPayload": {
+        "vehicleId": "FLT-06",
+        "suitabilityScore": 94,
+        "conflictChecked": true
+      },
+      "channel": "dispatch"
+    },
+    {
+      "id": "msg-1796900253671-3",
+      "timestamp": "2026-12-10T10:57:33.671Z",
+      "fromAgent": "route-optimizer",
+      "toAgent": "fleet-coord",
+      "incidentId": "INC-106",
+      "missionId": "MSN-405",
+      "summary": "Safest corridor Inland Ridge Detour Corridor -> Fleet Agent (Risk 8/100, 108 min)",
+      "structuredPayload": {
+        "distanceKm": 90.1,
+        "estimatedMinutes": 108,
+        "safetyScore": 92,
+        "riskScore": 8
+      },
+      "channel": "routing"
+    },
+    {
+      "id": "msg-1796900253671-2",
+      "timestamp": "2026-12-10T10:57:33.671Z",
+      "fromAgent": "supply-intel",
+      "toAgent": "route-optimizer",
+      "incidentId": "INC-106",
+      "missionId": "MSN-405",
+      "summary": "Reserved 8,695 units at Thanjavur Cauvery Delta Hub -> Route Agent (100% coverage)",
+      "structuredPayload": {
+        "warehouseId": "WH-01",
+        "coveragePct": 100,
+        "food": 1900,
+        "water": 4600,
+        "medicine": 320
+      },
+      "channel": "inventory"
+    },
+    {
+      "id": "msg-1796900253671-1",
+      "timestamp": "2026-12-10T10:57:33.671Z",
+      "fromAgent": "disaster-monitor",
+      "toAgent": "supply-intel",
+      "incidentId": "INC-106",
+      "missionId": "MSN-405",
+      "summary": "Incident report INC-106 -> Supply Agent (P2 - High, 9,600 affected)",
+      "structuredPayload": {
+        "disasterType": "Flood",
+        "severity": "High",
+        "affectedPopulation": 9600,
+        "priorityScore": 83
+      },
+      "channel": "telemetry"
+    },
+    {
+      "id": "msg-init-1",
+      "timestamp": "2026-12-09T18:30:00.000Z",
+      "fromAgent": "disaster-monitor",
+      "toAgent": "supply-intel",
+      "incidentId": "INC-101",
+      "missionId": "MSN-401",
+      "summary": "Structured flood report INC-101 (Keechankuppam) -> Supply Agent (P1 Critical, 16,400 residents)",
+      "structuredPayload": {
+        "affectedPopulation": 16400,
+        "severity": "Critical",
+        "priorityScore": 96,
+        "radiusKm": 9
+      },
+      "channel": "telemetry"
+    },
+    {
+      "id": "msg-init-2",
+      "timestamp": "2026-12-09T18:30:00.000Z",
+      "fromAgent": "supply-intel",
+      "toAgent": "route-optimizer",
+      "incidentId": "INC-101",
+      "missionId": "MSN-401",
+      "summary": "Reserved 18,650 units at WH-01 Thanjavur Hub -> Route Agent (100% coverage)",
+      "structuredPayload": {
+        "warehouseId": "WH-01",
+        "food": 4200,
+        "water": 9500,
+        "medicine": 650,
+        "coveragePct": 100
+      },
+      "channel": "inventory"
+    },
+    {
+      "id": "msg-init-3",
+      "timestamp": "2026-12-09T19:10:00.000Z",
+      "fromAgent": "route-optimizer",
+      "toAgent": "fleet-coord",
+      "incidentId": "INC-101",
+      "missionId": "MSN-401",
+      "summary": "Safe bypass NH-83 Ridge Detour cleared -> Fleet Agent (Risk 8/100, avoided BLK-01 & BLK-03)",
+      "structuredPayload": {
+        "distanceKm": 92.4,
+        "safetyScore": 92,
+        "riskScore": 8,
+        "avoidedBlock": "BLK-01"
+      },
+      "channel": "routing"
+    },
+    {
+      "id": "msg-init-4",
+      "timestamp": "2026-12-09T19:10:00.000Z",
+      "fromAgent": "fleet-coord",
+      "toAgent": "mission-planner",
+      "incidentId": "INC-101",
+      "missionId": "MSN-401",
+      "summary": "Assigned TITAN-CARGO 04 (22t) -> Mission Planning Agent (conflict-free lock)",
+      "structuredPayload": {
+        "vehicleId": "FLT-02",
+        "capacityTons": 22,
+        "suitabilityScore": 92
+      },
+      "channel": "dispatch"
+    },
+    {
+      "id": "msg-init-5",
+      "timestamp": "2026-12-09T19:45:00.000Z",
+      "fromAgent": "mission-planner",
+      "toAgent": "central-orchestrator",
+      "incidentId": "INC-101",
+      "missionId": "MSN-401",
+      "summary": "Drafted P1 mission blueprint MSN-401 -> Central Orchestrator (Readiness 93%)",
+      "structuredPayload": {
+        "missionId": "MSN-401",
+        "priority": "P1 - Critical",
+        "readinessScore": 93
+      },
+      "channel": "planning"
+    },
+    {
+      "id": "msg-init-6",
+      "timestamp": "2026-12-09T20:15:00.000Z",
+      "fromAgent": "central-orchestrator",
+      "toAgent": "fleet-coord",
+      "incidentId": "INC-101",
+      "missionId": "MSN-401",
+      "summary": "Committed MSN-401 dispatch plan for Keechankuppam via Rule-Based Logistics Engine",
+      "structuredPayload": {
+        "missionId": "MSN-401",
+        "confidence": 93,
+        "status": "In Transit"
+      },
+      "channel": "orchestration"
+    }
+  ],
+  "executionLogs": [
+    {
+      "id": "log-1796900298994",
+      "timestamp": "2026-12-10T10:58:18.994Z",
+      "agentId": "central-orchestrator",
+      "level": "success",
+      "message": "Mission MSN-403 transitioned to Delivered.",
+      "missionId": "MSN-403"
+    },
+    {
+      "id": "log-1796900297602",
+      "timestamp": "2026-12-10T10:58:17.602Z",
+      "agentId": "central-orchestrator",
+      "level": "info",
+      "message": "Mission MSN-403 transitioned to In Transit.",
+      "missionId": "MSN-403"
+    },
+    {
+      "id": "log-1796900255454",
+      "timestamp": "2026-12-10T10:57:35.454Z",
+      "agentId": "fleet-coord",
+      "level": "success",
+      "message": "Assigned vehicle FLT-03 to mission MSN-403.",
+      "missionId": "MSN-403"
+    },
+    {
+      "id": "log-delivered-1796900254661",
+      "timestamp": "2026-12-10T10:57:34.661Z",
+      "agentId": "central-orchestrator",
+      "level": "success",
+      "message": "Mission MSN-405 Delivered to Sirkazhi, Nagapattinam District; warehouse stock committed and IRON-ATLAS 09 returned Available.",
+      "missionId": "MSN-405"
+    },
+    {
+      "id": "log-transit-1796900254097",
+      "timestamp": "2026-12-10T10:57:34.097Z",
+      "agentId": "fleet-coord",
+      "level": "info",
+      "message": "IRON-ATLAS 09 launched In Transit on Inland Ridge Detour Corridor (MSN-405).",
+      "missionId": "MSN-405"
+    },
+    {
+      "id": "log-1796900253671-6",
+      "timestamp": "2026-12-10T10:57:33.671Z",
+      "agentId": "central-orchestrator",
+      "level": "success",
+      "message": "Central Orchestrator published MSN-405 (Rule-Based Fallback) in 2679ms.",
+      "missionId": "MSN-405"
+    },
+    {
+      "id": "log-1796900253671-5",
+      "timestamp": "2026-12-10T10:57:33.671Z",
+      "agentId": "mission-planner",
+      "level": "info",
+      "message": "Mission Planning Agent compiled MSN-405 (P2 - High, readiness 90%).",
+      "missionId": "MSN-405"
+    },
+    {
+      "id": "log-1796900253671-4",
+      "timestamp": "2026-12-10T10:57:33.671Z",
+      "agentId": "fleet-coord",
+      "level": "success",
+      "message": "Locked IRON-ATLAS 09 onto MSN-405 with conflict check passed.",
+      "missionId": "MSN-405"
+    },
+    {
+      "id": "log-1796900253671-3",
+      "timestamp": "2026-12-10T10:57:33.671Z",
+      "agentId": "route-optimizer",
+      "level": "info",
+      "message": "Compared 3 routes; selected Inland Ridge Detour Corridor (safety 92/100, risk 8/100).",
+      "missionId": "MSN-405"
+    },
+    {
+      "id": "log-1796900253671-2",
+      "timestamp": "2026-12-10T10:57:33.671Z",
+      "agentId": "supply-intel",
+      "level": "success",
+      "message": "Thanjavur Cauvery Delta Hub allocated 8,695 units (100% coverage).",
+      "missionId": "MSN-405"
+    },
+    {
+      "id": "log-1796900253671-1",
+      "timestamp": "2026-12-10T10:57:33.671Z",
+      "agentId": "disaster-monitor",
+      "level": "warning",
+      "message": "INC-106 analysed: High Flood — Sirkazhi, Nagapattinam District (9,600 affected).",
+      "missionId": "MSN-405"
+    },
+    {
+      "id": "log-s5-1796900251268",
+      "timestamp": "2026-12-10T10:57:31.268Z",
+      "agentId": "mission-planner",
+      "level": "info",
+      "message": "Mission Planning Agent queued MSN-405 (P2 - High, Approved).",
+      "missionId": "MSN-405"
+    },
+    {
+      "id": "log-s4-1796900250713",
+      "timestamp": "2026-12-10T10:57:30.713Z",
+      "agentId": "fleet-coord",
+      "level": "success",
+      "message": "Locked IRON-ATLAS 09 onto MSN-405 without schedule conflict.",
+      "missionId": "MSN-405"
+    },
+    {
+      "id": "log-s3-1796900250150",
+      "timestamp": "2026-12-10T10:57:30.150Z",
+      "agentId": "route-optimizer",
+      "level": "info",
+      "message": "Selected Inland Ridge Detour Corridor (Safety 92/100, 90.1 km).",
+      "missionId": "MSN-405"
+    },
+    {
+      "id": "log-s2-1796900249585",
+      "timestamp": "2026-12-10T10:57:29.585Z",
+      "agentId": "supply-intel",
+      "level": "success",
+      "message": "Thanjavur Cauvery Delta Hub reserved 8,695 units (100% coverage).",
+      "missionId": "MSN-405"
+    },
+    {
+      "id": "log-s1-1796900249020",
+      "timestamp": "2026-12-10T10:57:29.020Z",
+      "agentId": "disaster-monitor",
+      "level": "warning",
+      "message": "INC-106 detected: High Flood — Sirkazhi, Nagapattinam District (9,600 affected)."
+    },
+    {
+      "id": "log-init-1",
+      "timestamp": "2026-12-09T18:30:00.000Z",
+      "agentId": "disaster-monitor",
+      "level": "critical",
+      "message": "INC-101 analysed: Keechankuppam & Akkaraipettai coastal flood (16,400 residents, score 96/100).",
+      "missionId": "MSN-401"
+    },
+    {
+      "id": "log-init-2",
+      "timestamp": "2026-12-09T18:30:00.000Z",
+      "agentId": "supply-intel",
+      "level": "success",
+      "message": "WH-01 Thanjavur reserved 18,650 units (4,200 food, 9,500L water, 650 med, 1,200 kits) with zero over-allocation.",
+      "missionId": "MSN-401"
+    },
+    {
+      "id": "log-init-3",
+      "timestamp": "2026-12-09T19:10:00.000Z",
+      "agentId": "route-optimizer",
+      "level": "warning",
+      "message": "ECR Keechankuppam–Velankanni submerged (BLK-01); NH-83 Mannargudi Ridge Detour selected (Safety 92/100).",
+      "missionId": "MSN-401"
+    },
+    {
+      "id": "log-init-4",
+      "timestamp": "2026-12-09T19:10:00.000Z",
+      "agentId": "fleet-coord",
+      "level": "success",
+      "message": "TITAN-CARGO 04 locked on MSN-401 (22t Heavy Relief Truck, 52% transit progress).",
+      "missionId": "MSN-401"
+    },
+    {
+      "id": "log-init-5",
+      "timestamp": "2026-12-09T19:45:00.000Z",
+      "agentId": "mission-planner",
+      "level": "info",
+      "message": "Compiled coordinated P1 mission plan MSN-401 combining all 4 specialist outputs.",
+      "missionId": "MSN-401"
+    },
+    {
+      "id": "log-init-6",
+      "timestamp": "2026-12-09T20:15:00.000Z",
+      "agentId": "central-orchestrator",
+      "level": "success",
+      "message": "Orchestration trace TRC-MSN-401 committed MSN-401; MSN-403 staged for Kilvelur dispatch.",
+      "missionId": "MSN-401"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif-1796900253672",
+      "timestamp": "2026-12-10T10:57:33.672Z",
+      "title": "Autonomous Mission MSN-405 Generated",
+      "message": "P2 - High dispatch to Sirkazhi, Nagapattinam District via Thanjavur Cauvery Delta Hub.",
+      "severity": "success",
+      "read": false,
+      "targetSection": "mission-control"
+    },
+    {
+      "id": "notif-1",
+      "timestamp": "2026-12-09T20:15:00.000Z",
+      "title": "Low Medicine Buffer — Villupuram Staging Base",
+      "message": "Medicines at WH-03 dropped to 520 kits (threshold: 600). Restock recommended.",
+      "severity": "warning",
+      "read": false,
+      "targetSection": "supply-intelligence"
+    },
+    {
+      "id": "notif-2",
+      "timestamp": "2026-12-09T19:45:00.000Z",
+      "title": "MSN-403 Awaiting Vehicle Assignment (Kilvelur)",
+      "message": "Kilvelur & Nagore flood mission is approved and needs an available relief vehicle.",
+      "severity": "critical",
+      "read": false,
+      "targetSection": "mission-control"
+    },
+    {
+      "id": "notif-3",
+      "timestamp": "2026-12-09T19:10:00.000Z",
+      "title": "ECR Keechankuppam–Velankanni Submerged (BLK-01)",
+      "message": "Coastal NH-32 causeway blocked under 1.6m surge; inland ridge detours active.",
+      "severity": "info",
+      "read": true,
+      "targetSection": "live-map"
+    }
+  ],
+  "analyticsHistory": [
+    {
+      "label": "06:00",
+      "incidents": 1,
+      "missionsCompleted": 1,
+      "suppliesDispatched": 3200,
+      "agentDecisions": 5
+    },
+    {
+      "label": "09:00",
+      "incidents": 2,
+      "missionsCompleted": 2,
+      "suppliesDispatched": 7400,
+      "agentDecisions": 10
+    },
+    {
+      "label": "12:00",
+      "incidents": 3,
+      "missionsCompleted": 3,
+      "suppliesDispatched": 11800,
+      "agentDecisions": 16
+    },
+    {
+      "label": "15:00",
+      "incidents": 4,
+      "missionsCompleted": 4,
+      "suppliesDispatched": 18500,
+      "agentDecisions": 22
+    },
+    {
+      "label": "18:00",
+      "incidents": 5,
+      "missionsCompleted": 4,
+      "suppliesDispatched": 29400,
+      "agentDecisions": 29
+    },
+    {
+      "label": "21:00",
+      "incidents": 5,
+      "missionsCompleted": 5,
+      "suppliesDispatched": 35450,
+      "agentDecisions": 35
+    },
+    {
+      "label": "10:57 AM",
+      "incidents": 6,
+      "missionsCompleted": 2,
+      "suppliesDispatched": 44145,
+      "agentDecisions": 41
+    }
+  ],
+  "latestOrchestrationTrace": {
+    "traceId": "TRC-MSN-405",
+    "incidentId": "INC-106",
+    "missionId": "MSN-405",
+    "triggeredAt": "2026-12-10T10:57:33.671Z",
+    "totalExecutionTimeMs": 2679,
+    "reasoningSource": "rule-based-fallback",
+    "geminiError": "{\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}",
+    "sharedContext": {
+      "incidentReport": {
+        "incidentId": "INC-106",
+        "disasterType": "Flood",
+        "locationName": "Sirkazhi, Nagapattinam District",
+        "coordinates": [
+          10.7672,
+          79.8449
+        ],
+        "severity": "High",
+        "affectedPopulation": 9600,
+        "urgentRequirements": {
+          "food": 1900,
+          "water": 4600,
+          "medicine": 320,
+          "blankets": 1400,
+          "kits": 475
+        },
+        "priorityScore": 83,
+        "priorityTier": "P2 - High",
+        "impactRadiusKm": 17
+      },
+      "supplyAssessment": {
+        "selectedWarehouseId": "WH-01",
+        "selectedWarehouseName": "Thanjavur Cauvery Delta Hub",
+        "distanceKm": 77.3,
+        "allocatedResources": {
+          "food": 1900,
+          "water": 4600,
+          "medicine": 320,
+          "blankets": 1400,
+          "kits": 475
+        },
+        "coveragePct": 100,
+        "warehouseScore": 92,
+        "shortages": [],
+        "overAllocationPrevented": true
+      },
+      "routeAnalysis": {
+        "selectedRouteId": "RT-WEST-0008",
+        "selectedRouteName": "Inland Ridge Detour Corridor",
+        "distanceKm": 90.1,
+        "estimatedMinutes": 108,
+        "safetyScore": 92,
+        "riskScore": 8,
+        "avoidedBlockedRoadIds": [
+          "BLK-01",
+          "BLK-02",
+          "BLK-03",
+          "BLK-04"
+        ],
+        "candidatesEvaluated": 3
+      },
+      "fleetAssignment": {
+        "assignedVehicleId": "FLT-06",
+        "assignedVehicleCallsign": "IRON-ATLAS 09",
+        "vehicleType": "Heavy Relief Truck",
+        "suitabilityScore": 94,
+        "availablePoolCount": 5,
+        "conflictChecked": true,
+        "trackingStatus": "Assigned (35% Staged)"
+      },
+      "missionPlan": {
+        "missionId": "MSN-405",
+        "priority": "P2 - High",
+        "status": "Assigned",
+        "progressPercent": 35,
+        "readinessScore": 90,
+        "completionTrackingStage": "Dispatched for Transit"
+      },
+      "orchestratorSynthesis": {
+        "overallConfidence": 90,
+        "reasoningSource": "rule-based-fallback",
+        "finalSummary": "Central Orchestrator committed MSN-405 (P2 - High) via Rule-Based Fallback Engine: 8,695 units from Thanjavur Cauvery Delta Hub, safe corridor Inland Ridge Detour Corridor (92/100 safety), assigned IRON-ATLAS 09."
+      }
+    },
+    "agentRuns": [
+      {
+        "agentId": "disaster-monitor",
+        "agentName": "Disaster Monitoring Agent",
+        "responsibility": "Analyses disaster type, severity, affected locations, and urgent requirements.",
+        "status": "Completed",
+        "executionTimeMs": 142,
+        "startedAt": "2026-12-10T10:57:28.878Z",
+        "completedAt": "2026-12-10T10:57:28.879Z",
+        "inputReceived": {
+          "disasterType": "Flood",
+          "locationName": "Sirkazhi, Nagapattinam District",
+          "severity": "High",
+          "affectedPopulation": 9600,
+          "requestedUnits": 8695
+        },
+        "decisionProduced": {
+          "incidentId": "INC-106",
+          "coordinates": [
+            10.7672,
+            79.8449
+          ],
+          "priorityTier": "P2 - High",
+          "priorityScore": 83,
+          "impactRadiusKm": 17,
+          "nearbySheltersChecked": 6
+        },
+        "summary": "Severity High Flood impacting 9,600 residents with 8,695 requested units yields priority score 83/100 (P2 - High)."
+      },
+      {
+        "agentId": "supply-intel",
+        "agentName": "Supply Intelligence Agent",
+        "responsibility": "Inspects warehouse food, water, medicine & kits; detects shortages and prevents over-allocation.",
+        "status": "Completed",
+        "executionTimeMs": 142,
+        "startedAt": "2026-12-10T10:57:29.443Z",
+        "completedAt": "2026-12-10T10:57:29.444Z",
+        "inputReceived": {
+          "incidentId": "INC-106",
+          "targetCoordinates": [
+            10.7672,
+            79.8449
+          ],
+          "urgentRequirements": {
+            "food": 1900,
+            "water": 4600,
+            "medicine": 320,
+            "blankets": 1400,
+            "kits": 475
+          },
+          "warehousesEvaluated": 4
+        },
+        "decisionProduced": {
+          "selectedWarehouseId": "WH-01",
+          "selectedWarehouseName": "Thanjavur Cauvery Delta Hub",
+          "allocatedResources": {
+            "food": 1900,
+            "water": 4600,
+            "medicine": 320,
+            "blankets": 1400,
+            "kits": 475
+          },
+          "totalAllocatedUnits": 8695,
+          "coveragePct": 100,
+          "shortages": [],
+          "overAllocationPrevented": true
+        },
+        "summary": "Selected Thanjavur Cauvery Delta Hub (77.3 km away, 100% coverage, score 92/100). 100% of requested food, water, medicine, blankets & kits available in unreserved stock."
+      },
+      {
+        "agentId": "route-optimizer",
+        "agentName": "Route Optimization Agent",
+        "responsibility": "Evaluates roadblocks & flood zones, scores corridor risk, and picks safest route.",
+        "status": "Completed",
+        "executionTimeMs": 142,
+        "startedAt": "2026-12-10T10:57:30.007Z",
+        "completedAt": "2026-12-10T10:57:30.009Z",
+        "inputReceived": {
+          "originWarehouseId": "WH-01",
+          "originCoords": [
+            10.787,
+            79.1378
+          ],
+          "destinationCoords": [
+            10.7672,
+            79.8449
+          ],
+          "activeRoadblocks": [
+            "BLK-01",
+            "BLK-02",
+            "BLK-03",
+            "BLK-04"
+          ],
+          "disasterType": "Flood"
+        },
+        "decisionProduced": {
+          "selectedRouteId": "RT-WEST-0008",
+          "selectedRouteName": "Inland Ridge Detour Corridor",
+          "distanceKm": 90.1,
+          "estimatedMinutes": 108,
+          "safetyScore": 92,
+          "riskScore": 8,
+          "avoidedBlockedRoadIds": [
+            "BLK-01",
+            "BLK-02",
+            "BLK-03",
+            "BLK-04"
+          ]
+        },
+        "summary": "Evaluated 3 corridors; selected Inland Ridge Detour Corridor (90.1 km, ~108 min, safety 92/100, risk 8/100). Clear of active roadblocks."
+      },
+      {
+        "agentId": "fleet-coord",
+        "agentName": "Fleet Coordination Agent",
+        "responsibility": "Inspects vehicle capacity & availability, blocks conflicts, and tracks transit progress.",
+        "status": "Completed",
+        "executionTimeMs": 141,
+        "startedAt": "2026-12-10T10:57:30.572Z",
+        "completedAt": "2026-12-10T10:57:30.572Z",
+        "inputReceived": {
+          "warehouseId": "WH-01",
+          "payloadUnits": 8695,
+          "routeName": "Inland Ridge Detour Corridor",
+          "totalFleetChecked": 7,
+          "idlePoolCount": 5
+        },
+        "decisionProduced": {
+          "assignedVehicleId": "FLT-06",
+          "assignedVehicleCallsign": "IRON-ATLAS 09",
+          "vehicleType": "Heavy Relief Truck",
+          "suitabilityScore": 94,
+          "conflictChecked": true
+        },
+        "summary": "Assigned IRON-ATLAS 09 (Heavy Relief Truck, 24t capacity, 86% fuel, 0.9 km from Thanjavur Cauvery Delta Hub, suitability 94/100) without schedule conflict."
+      },
+      {
+        "agentId": "mission-planner",
+        "agentName": "Mission Planning Agent",
+        "responsibility": "Combines specialist outputs, prioritises requests, builds relief missions, and tracks completion.",
+        "status": "Completed",
+        "executionTimeMs": 132,
+        "startedAt": "2026-12-10T10:57:31.136Z",
+        "completedAt": "2026-12-10T10:57:31.136Z",
+        "inputReceived": {
+          "incidentId": "INC-106",
+          "priorityTier": "P2 - High",
+          "warehouseId": "WH-01",
+          "routeSafetyScore": 92,
+          "vehicleCallsign": "IRON-ATLAS 09"
+        },
+        "decisionProduced": {
+          "missionId": "MSN-405",
+          "priority": "P2 - High",
+          "status": "Assigned",
+          "progressPercent": 35,
+          "readinessScore": 90
+        },
+        "summary": "Combined 4 specialist assessments into P2 - High relief mission MSN-405 (Approved, readiness 90/100)."
+      },
+      {
+        "agentId": "central-orchestrator",
+        "agentName": "Central AI Orchestrator",
+        "responsibility": "Coordinates all 5 specialised agents via shared emergency context and commits final action plans.",
+        "status": "Completed",
+        "executionTimeMs": 1980,
+        "startedAt": "2026-12-10T10:57:33.671Z",
+        "completedAt": "2026-12-10T10:57:33.671Z",
+        "inputReceived": {
+          "traceId": "TRC-MSN-405",
+          "specialistAgentsCompleted": 5,
+          "sharedContextSections": 5,
+          "geminiRequested": true
+        },
+        "decisionProduced": {
+          "missionId": "MSN-405",
+          "status": "Assigned",
+          "overallConfidence": 90,
+          "reasoningSource": "rule-based-fallback",
+          "modelName": "deterministic-fallback"
+        },
+        "summary": "Central Orchestrator committed MSN-405 (P2 - High) via Rule-Based Fallback Engine: 8,695 units from Thanjavur Cauvery Delta Hub, safe corridor Inland Ridge Detour Corridor (92/100 safety), assigned IRON-ATLAS 09."
+      }
+    ],
+    "finalDecisionSummary": "Central Orchestrator committed MSN-405 (P2 - High) via Rule-Based Fallback Engine: 8,695 units from Thanjavur Cauvery Delta Hub, safe corridor Inland Ridge Detour Corridor (92/100 safety), assigned IRON-ATLAS 09."
+  },
+  "orchestrationHistory": [
+    {
+      "traceId": "TRC-MSN-405",
+      "incidentId": "INC-106",
+      "missionId": "MSN-405",
+      "triggeredAt": "2026-12-10T10:57:33.671Z",
+      "totalExecutionTimeMs": 2679,
+      "reasoningSource": "rule-based-fallback",
+      "geminiError": "{\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}",
+      "sharedContext": {
+        "incidentReport": {
+          "incidentId": "INC-106",
+          "disasterType": "Flood",
+          "locationName": "Sirkazhi, Nagapattinam District",
+          "coordinates": [
+            10.7672,
+            79.8449
+          ],
+          "severity": "High",
+          "affectedPopulation": 9600,
+          "urgentRequirements": {
+            "food": 1900,
+            "water": 4600,
+            "medicine": 320,
+            "blankets": 1400,
+            "kits": 475
+          },
+          "priorityScore": 83,
+          "priorityTier": "P2 - High",
+          "impactRadiusKm": 17
+        },
+        "supplyAssessment": {
+          "selectedWarehouseId": "WH-01",
+          "selectedWarehouseName": "Thanjavur Cauvery Delta Hub",
+          "distanceKm": 77.3,
+          "allocatedResources": {
+            "food": 1900,
+            "water": 4600,
+            "medicine": 320,
+            "blankets": 1400,
+            "kits": 475
+          },
+          "coveragePct": 100,
+          "warehouseScore": 92,
+          "shortages": [],
+          "overAllocationPrevented": true
+        },
+        "routeAnalysis": {
+          "selectedRouteId": "RT-WEST-0008",
+          "selectedRouteName": "Inland Ridge Detour Corridor",
+          "distanceKm": 90.1,
+          "estimatedMinutes": 108,
+          "safetyScore": 92,
+          "riskScore": 8,
+          "avoidedBlockedRoadIds": [
+            "BLK-01",
+            "BLK-02",
+            "BLK-03",
+            "BLK-04"
+          ],
+          "candidatesEvaluated": 3
+        },
+        "fleetAssignment": {
+          "assignedVehicleId": "FLT-06",
+          "assignedVehicleCallsign": "IRON-ATLAS 09",
+          "vehicleType": "Heavy Relief Truck",
+          "suitabilityScore": 94,
+          "availablePoolCount": 5,
+          "conflictChecked": true,
+          "trackingStatus": "Assigned (35% Staged)"
+        },
+        "missionPlan": {
+          "missionId": "MSN-405",
+          "priority": "P2 - High",
+          "status": "Assigned",
+          "progressPercent": 35,
+          "readinessScore": 90,
+          "completionTrackingStage": "Dispatched for Transit"
+        },
+        "orchestratorSynthesis": {
+          "overallConfidence": 90,
+          "reasoningSource": "rule-based-fallback",
+          "finalSummary": "Central Orchestrator committed MSN-405 (P2 - High) via Rule-Based Fallback Engine: 8,695 units from Thanjavur Cauvery Delta Hub, safe corridor Inland Ridge Detour Corridor (92/100 safety), assigned IRON-ATLAS 09."
+        }
+      },
+      "agentRuns": [
+        {
+          "agentId": "disaster-monitor",
+          "agentName": "Disaster Monitoring Agent",
+          "responsibility": "Analyses disaster type, severity, affected locations, and urgent requirements.",
+          "status": "Completed",
+          "executionTimeMs": 142,
+          "startedAt": "2026-12-10T10:57:28.878Z",
+          "completedAt": "2026-12-10T10:57:28.879Z",
+          "inputReceived": {
+            "disasterType": "Flood",
+            "locationName": "Sirkazhi, Nagapattinam District",
+            "severity": "High",
+            "affectedPopulation": 9600,
+            "requestedUnits": 8695
+          },
+          "decisionProduced": {
+            "incidentId": "INC-106",
+            "coordinates": [
+              10.7672,
+              79.8449
+            ],
+            "priorityTier": "P2 - High",
+            "priorityScore": 83,
+            "impactRadiusKm": 17,
+            "nearbySheltersChecked": 6
+          },
+          "summary": "Severity High Flood impacting 9,600 residents with 8,695 requested units yields priority score 83/100 (P2 - High)."
+        },
+        {
+          "agentId": "supply-intel",
+          "agentName": "Supply Intelligence Agent",
+          "responsibility": "Inspects warehouse food, water, medicine & kits; detects shortages and prevents over-allocation.",
+          "status": "Completed",
+          "executionTimeMs": 142,
+          "startedAt": "2026-12-10T10:57:29.443Z",
+          "completedAt": "2026-12-10T10:57:29.444Z",
+          "inputReceived": {
+            "incidentId": "INC-106",
+            "targetCoordinates": [
+              10.7672,
+              79.8449
+            ],
+            "urgentRequirements": {
+              "food": 1900,
+              "water": 4600,
+              "medicine": 320,
+              "blankets": 1400,
+              "kits": 475
+            },
+            "warehousesEvaluated": 4
+          },
+          "decisionProduced": {
+            "selectedWarehouseId": "WH-01",
+            "selectedWarehouseName": "Thanjavur Cauvery Delta Hub",
+            "allocatedResources": {
+              "food": 1900,
+              "water": 4600,
+              "medicine": 320,
+              "blankets": 1400,
+              "kits": 475
+            },
+            "totalAllocatedUnits": 8695,
+            "coveragePct": 100,
+            "shortages": [],
+            "overAllocationPrevented": true
+          },
+          "summary": "Selected Thanjavur Cauvery Delta Hub (77.3 km away, 100% coverage, score 92/100). 100% of requested food, water, medicine, blankets & kits available in unreserved stock."
+        },
+        {
+          "agentId": "route-optimizer",
+          "agentName": "Route Optimization Agent",
+          "responsibility": "Evaluates roadblocks & flood zones, scores corridor risk, and picks safest route.",
+          "status": "Completed",
+          "executionTimeMs": 142,
+          "startedAt": "2026-12-10T10:57:30.007Z",
+          "completedAt": "2026-12-10T10:57:30.009Z",
+          "inputReceived": {
+            "originWarehouseId": "WH-01",
+            "originCoords": [
+              10.787,
+              79.1378
+            ],
+            "destinationCoords": [
+              10.7672,
+              79.8449
+            ],
+            "activeRoadblocks": [
+              "BLK-01",
+              "BLK-02",
+              "BLK-03",
+              "BLK-04"
+            ],
+            "disasterType": "Flood"
+          },
+          "decisionProduced": {
+            "selectedRouteId": "RT-WEST-0008",
+            "selectedRouteName": "Inland Ridge Detour Corridor",
+            "distanceKm": 90.1,
+            "estimatedMinutes": 108,
+            "safetyScore": 92,
+            "riskScore": 8,
+            "avoidedBlockedRoadIds": [
+              "BLK-01",
+              "BLK-02",
+              "BLK-03",
+              "BLK-04"
+            ]
+          },
+          "summary": "Evaluated 3 corridors; selected Inland Ridge Detour Corridor (90.1 km, ~108 min, safety 92/100, risk 8/100). Clear of active roadblocks."
+        },
+        {
+          "agentId": "fleet-coord",
+          "agentName": "Fleet Coordination Agent",
+          "responsibility": "Inspects vehicle capacity & availability, blocks conflicts, and tracks transit progress.",
+          "status": "Completed",
+          "executionTimeMs": 141,
+          "startedAt": "2026-12-10T10:57:30.572Z",
+          "completedAt": "2026-12-10T10:57:30.572Z",
+          "inputReceived": {
+            "warehouseId": "WH-01",
+            "payloadUnits": 8695,
+            "routeName": "Inland Ridge Detour Corridor",
+            "totalFleetChecked": 7,
+            "idlePoolCount": 5
+          },
+          "decisionProduced": {
+            "assignedVehicleId": "FLT-06",
+            "assignedVehicleCallsign": "IRON-ATLAS 09",
+            "vehicleType": "Heavy Relief Truck",
+            "suitabilityScore": 94,
+            "conflictChecked": true
+          },
+          "summary": "Assigned IRON-ATLAS 09 (Heavy Relief Truck, 24t capacity, 86% fuel, 0.9 km from Thanjavur Cauvery Delta Hub, suitability 94/100) without schedule conflict."
+        },
+        {
+          "agentId": "mission-planner",
+          "agentName": "Mission Planning Agent",
+          "responsibility": "Combines specialist outputs, prioritises requests, builds relief missions, and tracks completion.",
+          "status": "Completed",
+          "executionTimeMs": 132,
+          "startedAt": "2026-12-10T10:57:31.136Z",
+          "completedAt": "2026-12-10T10:57:31.136Z",
+          "inputReceived": {
+            "incidentId": "INC-106",
+            "priorityTier": "P2 - High",
+            "warehouseId": "WH-01",
+            "routeSafetyScore": 92,
+            "vehicleCallsign": "IRON-ATLAS 09"
+          },
+          "decisionProduced": {
+            "missionId": "MSN-405",
+            "priority": "P2 - High",
+            "status": "Assigned",
+            "progressPercent": 35,
+            "readinessScore": 90
+          },
+          "summary": "Combined 4 specialist assessments into P2 - High relief mission MSN-405 (Approved, readiness 90/100)."
+        },
+        {
+          "agentId": "central-orchestrator",
+          "agentName": "Central AI Orchestrator",
+          "responsibility": "Coordinates all 5 specialised agents via shared emergency context and commits final action plans.",
+          "status": "Completed",
+          "executionTimeMs": 1980,
+          "startedAt": "2026-12-10T10:57:33.671Z",
+          "completedAt": "2026-12-10T10:57:33.671Z",
+          "inputReceived": {
+            "traceId": "TRC-MSN-405",
+            "specialistAgentsCompleted": 5,
+            "sharedContextSections": 5,
+            "geminiRequested": true
+          },
+          "decisionProduced": {
+            "missionId": "MSN-405",
+            "status": "Assigned",
+            "overallConfidence": 90,
+            "reasoningSource": "rule-based-fallback",
+            "modelName": "deterministic-fallback"
+          },
+          "summary": "Central Orchestrator committed MSN-405 (P2 - High) via Rule-Based Fallback Engine: 8,695 units from Thanjavur Cauvery Delta Hub, safe corridor Inland Ridge Detour Corridor (92/100 safety), assigned IRON-ATLAS 09."
+        }
+      ],
+      "finalDecisionSummary": "Central Orchestrator committed MSN-405 (P2 - High) via Rule-Based Fallback Engine: 8,695 units from Thanjavur Cauvery Delta Hub, safe corridor Inland Ridge Detour Corridor (92/100 safety), assigned IRON-ATLAS 09."
+    }
+  ],
+  "lastUpdatedAt": "2026-12-10T10:58:19.025Z"
+}
